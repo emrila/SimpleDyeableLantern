@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "dyeablenightlight:block/light_blue_dyeable_lantern_hanging"
+    },
+    "facing=east": {
+      "model": "dyeablenightlight:block/light_blue_dyeable_lantern_wall",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "dyeablenightlight:block/light_blue_dyeable_lantern_wall"
+    },
+    "facing=south": {
+      "model": "dyeablenightlight:block/light_blue_dyeable_lantern_wall",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "dyeablenightlight:block/light_blue_dyeable_lantern"
+    },
+    "facing=west": {
+      "model": "dyeablenightlight:block/light_blue_dyeable_lantern_wall",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "dyeable_lantern",
+  "ingredients": [
+    "minecraft:white_dye",
+    [
+      "dyeablenightlight:orange_dyeable_lantern",
+      "dyeablenightlight:magenta_dyeable_lantern",
+      "dyeablenightlight:light_blue_dyeable_lantern",
+      "dyeablenightlight:yellow_dyeable_lantern",
+      "dyeablenightlight:lime_dyeable_lantern",
+      "dyeablenightlight:pink_dyeable_lantern",
+      "dyeablenightlight:gray_dyeable_lantern",
+      "dyeablenightlight:light_gray_dyeable_lantern",
+      "dyeablenightlight:cyan_dyeable_lantern",
+      "dyeablenightlight:purple_dyeable_lantern",
+      "dyeablenightlight:blue_dyeable_lantern",
+      "dyeablenightlight:brown_dyeable_lantern",
+      "dyeablenightlight:green_dyeable_lantern",
+      "dyeablenightlight:red_dyeable_lantern",
+      "dyeablenightlight:black_dyeable_lantern"
+    ]
+  ],
+  "result": {
+    "id": "dyeablenightlight:dyeable_lantern"
+  }
+}

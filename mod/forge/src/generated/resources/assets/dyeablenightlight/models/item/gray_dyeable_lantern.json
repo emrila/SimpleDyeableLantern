@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dyeablenightlight:item/gray_dyeable_lantern"
+  }
+}
