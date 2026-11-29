@@ -1,1 +1,1 @@
-# Dyeable Night Light
+# Simple Dyeable Lantern
