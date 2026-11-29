@@ -48,7 +48,6 @@ dependencyResolutionManagement {
     }
 }
 
-
 rootProject.name = 'DyeableNightLight'
 include 'common'
 include 'fabric'
