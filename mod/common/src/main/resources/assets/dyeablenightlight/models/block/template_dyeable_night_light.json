@@ -1,0 +1,75 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/block",
+	"textures": {
+		"top": "dyeablenightlight:block/dyeable_night_light_top",
+		"bottom": "dyeablenightlight:block/dyeable_night_light_bottom"
+	},
+	"elements": [
+		{
+			"name": "stand",
+			"from": [5, 0, 5],
+			"to": [11, 1, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 5]},
+			"faces": {
+				"north": {"uv": [5, 9, 11, 10], "texture": "#bottom"},
+				"east": {"uv": [5, 5, 11, 6], "texture": "#bottom"},
+				"south": {"uv": [5, 9, 11, 10], "texture": "#bottom"},
+				"west": {"uv": [5, 5, 11, 6], "rotation": 180, "texture": "#bottom"},
+				"down": {"uv": [5, 5, 11, 11], "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"name": "light",
+			"from": [5, 1, 5],
+			"to": [11, 6, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 1, 5]},
+			"faces": {
+				"north": {"uv": [0, 3, 6, 8], "texture": "#top"},
+				"east": {"uv": [0, 3, 6, 8], "texture": "#top"},
+				"south": {"uv": [0, 3, 6, 8], "texture": "#top"},
+				"west": {"uv": [0, 3, 6, 8], "texture": "#top"},
+				"up": {"uv": [0, 3, 6, 9], "texture": "#top"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 45, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -135, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"scale": [0.625, 0.625, 0.625]
+		},
+		"fixed": {
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"on_shelf": {
+			"rotation": [0, -180, 0]
+		}
+	},
+	"groups": [
+		{
+			"name": "standing",
+			"origin": [5, 2, 5],
+			"scope": 0,
+			"color": 5,
+			"children": [0, 1]
+		}
+	]
+}

@@ -1,7 +1,6 @@
-package org.emrila.emcmultiloader;
+package org.emrila.dyeablenightlight;
 
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
@@ -13,19 +12,25 @@ import net.neoforged.neoforge.event.server.ServerStartingEvent;
 @Mod(ModConstants.MOD_ID)
 public class EmcMultiLoader {
 
+
+
     public EmcMultiLoader(IEventBus eventBus) {
 
         NeoForge.EVENT_BUS.register(this);
         eventBus.addListener(EmcMultiLoader::commonSetup);
         eventBus.addListener(EmcMultiLoader::addCreative);
+
+        ModBlocks.BLOCKS.register(eventBus);
+        ModBlocks.ITEMS.register(eventBus);
     }
 
     private static void commonSetup(FMLCommonSetupEvent event) {
     }
 
     private static void addCreative(BuildCreativeModeTabContentsEvent event) {
-        ResourceKey<CreativeModeTab> tabKey = event.getTabKey();
-
+        if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
+            ModBlocks.DYEABLE_LANTERN_ITEMS.forEach(item -> event.accept(item.get()));
+        }
     }
 
     @SubscribeEvent

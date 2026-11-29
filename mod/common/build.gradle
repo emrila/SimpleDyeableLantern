@@ -8,6 +8,6 @@ neoForge {
 }
 
 dependencies {
-    compileOnly "net.fabricmc:sponge-mixin:${project.mixin_version}"
-    compileOnly annotationProcessor("io.github.llamalad7:mixinextras-common:${project.mixin_extras_version}")
+  //  compileOnly "net.fabricmc:sponge-mixin:${project.mixin_version}"
+  //  compileOnly annotationProcessor("io.github.llamalad7:mixinextras-common:${project.mixin_extras_version}")
 }

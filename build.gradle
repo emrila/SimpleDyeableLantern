@@ -11,3 +11,38 @@ subprojects {
         destinationDirectory = rootProject.layout.buildDirectory.dir('libs')
     }
 }
+
+
+tasks.register('runAllDatagen') {
+    group = 'emcmultiloader'
+    description = 'Generates resources for Fabric, Forge, and NeoForge.'
+
+    dependsOn(
+            ':fabric:runDatagen',
+            ':forge:runData',
+            ':neoforge:runData'
+    )
+}
+
+
+tasks.register('runFabricDatagen') {
+    group = 'emcmultiloader'
+    description = 'Generates resources for Fabric.'
+
+    dependsOn(':fabric:runDatagen')
+}
+
+tasks.register('runFabricClient'){
+    group = 'emcmultiloader'
+    dependsOn(':fabric:runClient')
+}
+
+tasks.register('runNeoForgeClient'){
+    group = 'emcmultiloader'
+    dependsOn(':neoforge:runClient')
+}
+
+tasks.register('runForgeClient'){
+    group = 'emcmultiloader'
+    dependsOn(':forge:runClient')
+}

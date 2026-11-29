@@ -1,7 +1,6 @@
-package org.emrila.emcmultiloader;
+package org.emrila.dyeablenightlight;
 
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.data.event.GatherDataEvent;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
@@ -15,6 +14,9 @@ public class EmcMultiLoader {
     public EmcMultiLoader(FMLJavaModLoadingContext context) {
         BusGroup modBusGroup = context.getModBusGroup();
 
+        ModBlocks.BLOCKS.register(modBusGroup);
+        ModBlocks.ITEMS.register(modBusGroup);
+
         FMLCommonSetupEvent.getBus(modBusGroup).addListener(EmcMultiLoader::commonSetup);
         BuildCreativeModeTabContentsEvent.BUS.addListener(EmcMultiLoader::addCreative);
         GatherDataEvent.getBus(modBusGroup).addListener(EmcMultiLoaderDataGen::gatherData);
@@ -24,8 +26,8 @@ public class EmcMultiLoader {
     }
 
     private static void addCreative(BuildCreativeModeTabContentsEvent event) {
-        ResourceKey<CreativeModeTab> tabKey = event.getTabKey();
-
+        if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
+            ModBlocks.DYEABLE_LANTERN_ITEMS.forEach(item -> event.accept(item.get()));
+        }
     }
-
 }
