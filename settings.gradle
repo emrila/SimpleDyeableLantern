@@ -48,7 +48,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = 'DyeableNightLight'
+rootProject.name = 'SimpleDyeableLantern'
 include 'common'
 include 'fabric'
 include 'neoforge'

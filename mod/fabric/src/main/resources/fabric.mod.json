@@ -14,14 +14,14 @@
     "issueTracker": "${issue_tracker_url}"
   },
   "license": "${mod_license}",
-  "icon": "assets/dyeablenightlight/icon.png",
+  "icon": "assets/simpledyeablelantern/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "org.emrila.dyeablenightlight.EmcMultiLoader"
+      "org.emrila.simpledyeablelantern.EmcMultiLoader"
     ],
     "fabric-datagen": [
-      "org.emrila.dyeablenightlight.EmcMultiLoaderDataGen"
+      "org.emrila.simpledyeablelantern.EmcMultiLoaderDataGen"
     ]
   },
   "mixins": [
