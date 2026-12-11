@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "simpledyeablelantern:block/gray_dyeable_lantern_hanging"
+    },
+    "facing=east": {
+      "model": "simpledyeablelantern:block/gray_dyeable_lantern_wall",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "simpledyeablelantern:block/gray_dyeable_lantern_wall"
+    },
+    "facing=south": {
+      "model": "simpledyeablelantern:block/gray_dyeable_lantern_wall",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "simpledyeablelantern:block/gray_dyeable_lantern"
+    },
+    "facing=west": {
+      "model": "simpledyeablelantern:block/gray_dyeable_lantern_wall",
+      "y": 270
+    }
+  }
+}

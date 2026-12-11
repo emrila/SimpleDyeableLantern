@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simpledyeablelantern:yellow_dyeable_lantern"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "simpledyeablelantern:blocks/yellow_dyeable_lantern"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "simpledyeablelantern:block/template_dyeable_night_light_wall",
+  "textures": {
+    "particle": "simpledyeablelantern:block/dyeable_night_light_bottom",
+    "top": "simpledyeablelantern:block/yellow_dyeable_lantern"
+  }
+}
