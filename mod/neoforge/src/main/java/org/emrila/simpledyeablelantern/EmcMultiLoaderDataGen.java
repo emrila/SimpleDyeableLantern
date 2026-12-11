@@ -18,7 +18,7 @@ public class EmcMultiLoaderDataGen {
 
     @SubscribeEvent
     public static void gatherClientData(GatherDataEvent.Client event) {
-        event.createProvider(LanternTextureProvider::new);
-        event.createProvider(ModModelProvider::new);
+        event.addProvider(LanternTextureProvider::new);
+        event.addProvider(ModModelProvider::new);
     }
 }
